@@ -1,1 +1,0 @@
-# dorsal-hand-vein-pad

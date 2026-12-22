@@ -1,0 +1,179 @@
+[
+  {
+    "run": "tome",
+    "match": {
+      "dataset": "synthetic_software_test",
+      "manifest_sha256": "ec97daa1370894bea35de078c6da59966651a37b636c0eb2c402376281c8cf95",
+      "frames_sha256": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec",
+      "counts": {
+        "train": {
+          "frames": 48,
+          "presentations": 24,
+          "subjects": [
+            "s00",
+            "s01",
+            "s02",
+            "s03",
+            "s04",
+            "s05"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "dev": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s06",
+            "s07",
+            "s08"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "test": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s09",
+            "s10",
+            "s11"
+          ],
+          "attacks": [
+            "pattern_b",
+            "unseen_c"
+          ]
+        }
+      },
+      "rule": "eer",
+      "views": [
+        "full",
+        "cropped"
+      ],
+      "positive": "bona_fide",
+      "aggregation": "mean frame score per presentation"
+    }
+  },
+  {
+    "run": "qiu",
+    "match": {
+      "dataset": "synthetic_software_test",
+      "manifest_sha256": "ec97daa1370894bea35de078c6da59966651a37b636c0eb2c402376281c8cf95",
+      "frames_sha256": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec",
+      "counts": {
+        "train": {
+          "frames": 48,
+          "presentations": 24,
+          "subjects": [
+            "s00",
+            "s01",
+            "s02",
+            "s03",
+            "s04",
+            "s05"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "dev": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s06",
+            "s07",
+            "s08"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "test": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s09",
+            "s10",
+            "s11"
+          ],
+          "attacks": [
+            "pattern_b",
+            "unseen_c"
+          ]
+        }
+      },
+      "rule": "eer",
+      "views": [
+        "full",
+        "cropped"
+      ],
+      "positive": "bona_fide",
+      "aggregation": "mean frame score per presentation"
+    }
+  },
+  {
+    "run": "pad",
+    "match": {
+      "dataset": "synthetic_software_test",
+      "manifest_sha256": "ec97daa1370894bea35de078c6da59966651a37b636c0eb2c402376281c8cf95",
+      "frames_sha256": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec",
+      "counts": {
+        "train": {
+          "frames": 48,
+          "presentations": 24,
+          "subjects": [
+            "s00",
+            "s01",
+            "s02",
+            "s03",
+            "s04",
+            "s05"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "dev": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s06",
+            "s07",
+            "s08"
+          ],
+          "attacks": [
+            "pattern_a",
+            "pattern_b"
+          ]
+        },
+        "test": {
+          "frames": 24,
+          "presentations": 12,
+          "subjects": [
+            "s09",
+            "s10",
+            "s11"
+          ],
+          "attacks": [
+            "pattern_b",
+            "unseen_c"
+          ]
+        }
+      },
+      "rule": "eer",
+      "views": [
+        "full",
+        "cropped"
+      ],
+      "positive": "bona_fide",
+      "aggregation": "mean frame score per presentation"
+    }
+  }
+]

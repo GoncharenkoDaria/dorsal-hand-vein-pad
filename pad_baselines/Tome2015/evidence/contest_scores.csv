@@ -1,0 +1,17 @@
+source,view,method,dev_rule,threshold,dev_n,test_n,dev_far_pct,dev_frr_pct,dev_hter_pct,dev_d_prime,test_far_pct,test_frr_pct,test_d_prime,fa,fr,test_hter_pct,table2_pct,matches
+published_scores_only,full,idiap,min_hter,0.53856,240,400,0.0,0.0,0.0,9.755382485248319,0.0,0.0,11.173110268140032,0,0,0.0,0,True
+published_scores_only,full,idiap,eer,0.53856,240,400,0.0,0.0,0.0,9.755382485248319,0.0,0.0,11.173110268140032,0,0,0.0,0,True
+published_scores_only,full,guc,min_hter,0.530201,240,400,0.0,0.0,0.0,5.46264195390608,0.0,8.0,4.469855900169474,0,16,4.0,4,True
+published_scores_only,full,guc,eer,0.530201,240,400,0.0,0.0,0.0,5.46264195390608,0.0,8.0,4.469855900169474,0,16,4.0,4,True
+published_scores_only,full,blab,min_hter,0.56,240,400,0.0,0.0,0.0,9.059720296353083,0.0,0.0,8.063612236151673,0,0,0.0,0,True
+published_scores_only,full,blab,eer,0.56,240,400,0.0,0.0,0.0,9.059720296353083,0.0,0.0,8.063612236151673,0,0,0.0,0,True
+published_scores_only,full,grip,min_hter,0.51,240,400,0.0,0.0,0.0,11.10255110733312,0.0,0.0,8.037075147367087,0,0,0.0,0,True
+published_scores_only,full,grip,eer,0.51,240,400,0.0,0.0,0.0,11.10255110733312,0.0,0.0,8.037075147367087,0,0,0.0,0,True
+published_scores_only,cropped,idiap,min_hter,0.7367253333332158,240,400,4.166667,40.833333,22.5,1.5836392525554914,11.0,30.0,1.821332189489928,22,60,20.5,20.5,True
+published_scores_only,cropped,idiap,eer,0.576639999999811,240,400,24.166667,24.166667,24.166667,1.5836392525554914,21.5,16.5,1.821332189489928,43,33,19.0,20.5,False
+published_scores_only,cropped,guc,min_hter,0.503368,240,400,0.0,0.0,0.0,5.096657732316379,1.5,4.0,3.813725874361217,3,8,2.75,2.75,True
+published_scores_only,cropped,guc,eer,0.503368,240,400,0.0,0.0,0.0,5.096657732316379,1.5,4.0,3.813725874361217,3,8,2.75,2.75,True
+published_scores_only,cropped,blab,min_hter,0.59,240,400,0.0,0.0,0.0,6.681160873333127,0.0,2.5,5.548791719712608,0,5,1.25,1.25,True
+published_scores_only,cropped,blab,eer,0.59,240,400,0.0,0.0,0.0,6.681160873333127,0.0,2.5,5.548791719712608,0,5,1.25,1.25,True
+published_scores_only,cropped,grip,min_hter,0.78,240,400,0.0,0.0,0.0,6.284434285335543,0.0,0.0,5.204781430131464,0,0,0.0,0,True
+published_scores_only,cropped,grip,eer,0.78,240,400,0.0,0.0,0.0,6.284434285335543,0.0,0.0,5.204781430131464,0,0,0.0,0,True

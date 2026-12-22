@@ -1,0 +1,9 @@
+# Tested on Windows x64, CPython 3.10. Also suitable for 3.11/3.12.
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+pillow==11.3.0
+opencv-python-headless==4.11.0.86
+certifi>=2025.1.31
+threadpoolctl==3.8.0
+pytest==8.4.2

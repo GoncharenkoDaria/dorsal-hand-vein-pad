@@ -1,0 +1,10 @@
+input_hw,view,step,output_shape,repeats,median_ms,p95_ms
+412x548,full,roi_381,381x381,20,3.0,3.521
+412x548,full,idiap,1,20,25.753,32.999
+412x548,full,guc,4864,20,81.688,99.522
+412x548,full,blab,108,20,197.917,215.117
+412x548,full,grip,1216,20,73.802,82.773
+381x381,cropped,idiap,1,20,13.803,16.871
+381x381,cropped,guc,4864,20,49.755,53.459
+381x381,cropped,blab,108,20,112.183,132.673
+381x381,cropped,grip,256,20,22.114,29.029

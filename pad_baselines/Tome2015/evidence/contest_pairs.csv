@@ -1,0 +1,9 @@
+source,dev_rule,method,label,presentations,subjects,wrong_full_only,wrong_cropped_only,wrong_both,correct_both,subjects_with_changes,error_delta_pp
+published_scores_only,min_hter,idiap,attack,200,50,0,22,0,178,18,11.0
+published_scores_only,min_hter,idiap,bona_fide,200,50,0,60,0,140,35,30.0
+published_scores_only,min_hter,guc,attack,200,50,0,3,0,197,2,1.5
+published_scores_only,min_hter,guc,bona_fide,200,50,11,3,5,181,12,-4.0
+published_scores_only,min_hter,blab,attack,200,50,0,0,0,200,0,0.0
+published_scores_only,min_hter,blab,bona_fide,200,50,0,5,0,195,3,2.5
+published_scores_only,min_hter,grip,attack,200,50,0,0,0,200,0,0.0
+published_scores_only,min_hter,grip,bona_fide,200,50,0,0,0,200,0,0.0

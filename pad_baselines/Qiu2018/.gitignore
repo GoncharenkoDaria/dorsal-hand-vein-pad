@@ -1,0 +1,17 @@
+.venv/
+.cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+*.pyc
+runs/
+data/
+private/
+*.npy
+*.npz
+*.png
+*.jpg
+*.bmp
+*.tif*

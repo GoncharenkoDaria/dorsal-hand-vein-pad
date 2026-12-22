@@ -1,0 +1,9 @@
+experiment,split,attack_type,unseen_in_train_and_dev,n,missed,apcer
+qiu_full,dev,pattern_a,False,3,2,0.6666666666666666
+qiu_full,dev,pattern_b,False,3,0,0.0
+qiu_full,test,pattern_b,False,3,0,0.0
+qiu_full,test,unseen_c,True,3,2,0.6666666666666666
+qiu_cropped,dev,pattern_a,False,3,1,0.3333333333333333
+qiu_cropped,dev,pattern_b,False,3,1,0.3333333333333333
+qiu_cropped,test,pattern_b,False,3,0,0.0
+qiu_cropped,test,unseen_c,True,3,1,0.3333333333333333

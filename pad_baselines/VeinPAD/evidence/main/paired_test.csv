@@ -1,0 +1,7 @@
+method,label,presentations,subjects,wrong_full_only,wrong_cropped_only,wrong_both,correct_both,subjects_with_changes,error_delta_pp
+debiasi,attack,6,3,0,0,3,3,0,0.0
+debiasi,bona_fide,6,3,0,0,0,6,0,0.0
+haralick,attack,6,3,0,0,4,2,0,0.0
+haralick,bona_fide,6,3,1,0,1,4,1,-16.666666666666668
+sift,attack,6,3,1,1,1,3,2,0.0
+sift,bona_fide,6,3,0,0,1,5,0,0.0

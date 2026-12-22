@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+pillow==11.3.0
+threadpoolctl==3.8.0
+pytest==8.4.2
+certifi>=2025.1.31

@@ -1,0 +1,29 @@
+{
+  "scope": "train only, one decision per frame, five disjoint groups, equal fold weights",
+  "subjects": 6,
+  "frames": 48,
+  "seed": 2805,
+  "manifest_sha256": "f42300e5d275f5b3ec3d40d9786ebad558087d90b0e0c5e48f96de2fbb8a6622",
+  "mean": {
+    "haralick_full": {
+      "apcer": 0.3,
+      "bpcer": 0.65,
+      "acer": 0.475
+    },
+    "sift_full": {
+      "apcer": 0.4,
+      "bpcer": 0.5,
+      "acer": 0.45
+    },
+    "haralick_cropped": {
+      "apcer": 0.35,
+      "bpcer": 0.65,
+      "acer": 0.5
+    },
+    "sift_cropped": {
+      "apcer": 0.65,
+      "bpcer": 0.425,
+      "acer": 0.5375
+    }
+  }
+}

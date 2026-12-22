@@ -1,0 +1,282 @@
+{
+  "note": "Feature checks only. No classifier, accuracy or biometric images.",
+  "opencv": "4.11.0",
+  "vera_files": 16,
+  "vera_subjects": 1,
+  "local_hand_files": 1,
+  "samples": [
+    {
+      "sample": "cropped/bf/029_L_1.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 1.1444091807533141e-07,
+      "mean_abs": 7.73849181641422e-09
+    },
+    {
+      "sample": "cropped/bf/029_L_2.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 9.346008322808075e-08,
+      "mean_abs": 7.3602414832023054e-09
+    },
+    {
+      "sample": "cropped/bf/029_R_1.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 1.182556150780556e-07,
+      "mean_abs": 9.630752057966882e-09
+    },
+    {
+      "sample": "cropped/bf/029_R_2.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 4.4822692890633675e-08,
+      "mean_abs": 6.88012956353236e-09
+    },
+    {
+      "sample": "cropped/pa/029_L_1.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 6.484985348720329e-08,
+      "mean_abs": 4.965635914897422e-09
+    },
+    {
+      "sample": "cropped/pa/029_L_2.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 3.528594971768939e-08,
+      "mean_abs": 5.119703844583692e-09
+    },
+    {
+      "sample": "cropped/pa/029_R_1.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 2.5272369419404583e-08,
+      "mean_abs": 4.924471943932667e-09
+    },
+    {
+      "sample": "cropped/pa/029_R_2.png",
+      "size": [
+        150,
+        565
+      ],
+      "descriptors": 9400,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 6.866455093401669e-08,
+      "mean_abs": 7.217301864076893e-09
+    },
+    {
+      "sample": "full/bf/029_L_1.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 9.727478023080494e-08,
+      "mean_abs": 8.153957084629251e-09
+    },
+    {
+      "sample": "full/bf/029_L_2.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 6.675720198856538e-08,
+      "mean_abs": 9.23177236676879e-09
+    },
+    {
+      "sample": "full/bf/029_R_1.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 7.629394538355427e-08,
+      "mean_abs": 9.037576729184405e-09
+    },
+    {
+      "sample": "full/bf/029_R_2.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 4.1961670138590534e-08,
+      "mean_abs": 4.402220375534559e-09
+    },
+    {
+      "sample": "full/pa/029_L_1.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 3.9100646942458184e-08,
+      "mean_abs": 5.075479451323937e-09
+    },
+    {
+      "sample": "full/pa/029_L_2.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 3.814697269177714e-08,
+      "mean_abs": 4.9220204476121505e-09
+    },
+    {
+      "sample": "full/pa/029_R_1.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 2.288818357065736e-08,
+      "mean_abs": 3.2732015213549284e-09
+    },
+    {
+      "sample": "full/pa/029_R_2.png",
+      "size": [
+        250,
+        665
+      ],
+      "descriptors": 18343,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 5.1498413089490214e-08,
+      "mean_abs": 5.834154770455267e-09
+    },
+    {
+      "sample": "hand_local",
+      "size": [
+        412,
+        548
+      ],
+      "descriptors": 24934,
+      "widths": [
+        36,
+        4,
+        9
+      ],
+      "finite": true,
+      "max_abs": 0.0010000295639038814,
+      "mean_abs": 0.000195740851147228
+    }
+  ],
+  "max_abs_vs_opencv_brisque": 0.0010000295639038814
+}

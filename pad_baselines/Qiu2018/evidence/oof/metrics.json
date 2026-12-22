@@ -1,0 +1,389 @@
+{
+  "dataset": "synthetic_software_test",
+  "rule": "eer",
+  "C": 1.0,
+  "seed": 2805,
+  "protocol": "oof",
+  "settings": {
+    "weight": 12.0,
+    "radius": 3,
+    "coding": "u2",
+    "max_iter": 600,
+    "tolerance": 0.0005
+  },
+  "counts": {
+    "train": {
+      "frames": 48,
+      "presentations": 24,
+      "subjects": [
+        "s00",
+        "s01",
+        "s02",
+        "s03",
+        "s04",
+        "s05"
+      ],
+      "attacks": [
+        "pattern_a",
+        "pattern_b"
+      ]
+    },
+    "dev": {
+      "frames": 24,
+      "presentations": 12,
+      "subjects": [
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "attacks": [
+        "pattern_a",
+        "pattern_b"
+      ]
+    },
+    "test": {
+      "frames": 24,
+      "presentations": 12,
+      "subjects": [
+        "s09",
+        "s10",
+        "s11"
+      ],
+      "attacks": [
+        "pattern_b",
+        "unseen_c"
+      ]
+    }
+  },
+  "methods": [
+    "qiu"
+  ],
+  "views": [
+    "full",
+    "cropped"
+  ],
+  "positive": "bona_fide",
+  "units": "fractions",
+  "unseen": [
+    "unseen_c"
+  ],
+  "aggregation": "mean frame score per presentation",
+  "manifest_sha256": "ec97daa1370894bea35de078c6da59966651a37b636c0eb2c402376281c8cf95",
+  "python": "3.10.7",
+  "qiu_version": "1.0.0",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "pillow": "11.3.0"
+  },
+  "results": {
+    "qiu_full": {
+      "dev": {
+        "n_attack": 6,
+        "n_bona_fide": 6,
+        "threshold": 0.4467347103895125,
+        "apcer_pooled": 0.3333333333333333,
+        "bpcer": 0.3333333333333333,
+        "hter": 0.3333333333333333,
+        "eer": 0.3333333333333333,
+        "d_prime": 0.6873306377048132,
+        "apcer_by_type": {
+          "pattern_a": {
+            "n": 3,
+            "missed": 2,
+            "apcer": 0.6666666666666666
+          },
+          "pattern_b": {
+            "n": 3,
+            "missed": 0,
+            "apcer": 0.0
+          }
+        },
+        "apcer_worst": 0.6666666666666666,
+        "confusion": [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "acer": 0.3333333333333333
+      },
+      "test": {
+        "n_attack": 6,
+        "n_bona_fide": 6,
+        "threshold": 0.4467347103895125,
+        "apcer_pooled": 0.3333333333333333,
+        "bpcer": 0.16666666666666666,
+        "hter": 0.25,
+        "eer": 0.3333333333333333,
+        "d_prime": 1.136158080723455,
+        "apcer_by_type": {
+          "pattern_b": {
+            "n": 3,
+            "missed": 0,
+            "apcer": 0.0
+          },
+          "unseen_c": {
+            "n": 3,
+            "missed": 2,
+            "apcer": 0.6666666666666666
+          }
+        },
+        "apcer_worst": 0.6666666666666666,
+        "confusion": [
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "acer": 0.25
+      },
+      "train_seconds": 0.024894200003473088,
+      "audit": {
+        "held_out_train_subjects": [
+          [
+            "s00",
+            "s05"
+          ],
+          [
+            "s04"
+          ],
+          [
+            "s03"
+          ],
+          [
+            "s02"
+          ],
+          [
+            "s01"
+          ]
+        ],
+        "protocol": "oof",
+        "second_level_size": 48,
+        "first_level_sample_ids": [
+          "s00_p0_f0",
+          "s00_p0_f1",
+          "s00_p1_f0",
+          "s00_p1_f1",
+          "s00_p2_f0",
+          "s00_p2_f1",
+          "s00_p3_f0",
+          "s00_p3_f1",
+          "s01_p0_f0",
+          "s01_p0_f1",
+          "s01_p1_f0",
+          "s01_p1_f1",
+          "s01_p2_f0",
+          "s01_p2_f1",
+          "s01_p3_f0",
+          "s01_p3_f1",
+          "s02_p0_f0",
+          "s02_p0_f1",
+          "s02_p1_f0",
+          "s02_p1_f1",
+          "s02_p2_f0",
+          "s02_p2_f1",
+          "s02_p3_f0",
+          "s02_p3_f1",
+          "s03_p0_f0",
+          "s03_p0_f1",
+          "s03_p1_f0",
+          "s03_p1_f1",
+          "s03_p2_f0",
+          "s03_p2_f1",
+          "s03_p3_f0",
+          "s03_p3_f1",
+          "s04_p0_f0",
+          "s04_p0_f1",
+          "s04_p1_f0",
+          "s04_p1_f1",
+          "s04_p2_f0",
+          "s04_p2_f1",
+          "s04_p3_f0",
+          "s04_p3_f1",
+          "s05_p0_f0",
+          "s05_p0_f1",
+          "s05_p1_f0",
+          "s05_p1_f1",
+          "s05_p2_f0",
+          "s05_p2_f1",
+          "s05_p3_f0",
+          "s05_p3_f1"
+        ]
+      },
+      "features": 472
+    },
+    "qiu_cropped": {
+      "dev": {
+        "n_attack": 6,
+        "n_bona_fide": 6,
+        "threshold": 0.9510435034145439,
+        "apcer_pooled": 0.3333333333333333,
+        "bpcer": 0.3333333333333333,
+        "hter": 0.3333333333333333,
+        "eer": 0.3333333333333333,
+        "d_prime": 0.3698265234980853,
+        "apcer_by_type": {
+          "pattern_a": {
+            "n": 3,
+            "missed": 1,
+            "apcer": 0.3333333333333333
+          },
+          "pattern_b": {
+            "n": 3,
+            "missed": 1,
+            "apcer": 0.3333333333333333
+          }
+        },
+        "apcer_worst": 0.3333333333333333,
+        "confusion": [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "acer": 0.3333333333333333
+      },
+      "test": {
+        "n_attack": 6,
+        "n_bona_fide": 6,
+        "threshold": 0.9510435034145439,
+        "apcer_pooled": 0.16666666666666666,
+        "bpcer": 0.3333333333333333,
+        "hter": 0.25,
+        "eer": 0.3333333333333333,
+        "d_prime": 1.0452373952259602,
+        "apcer_by_type": {
+          "pattern_b": {
+            "n": 3,
+            "missed": 0,
+            "apcer": 0.0
+          },
+          "unseen_c": {
+            "n": 3,
+            "missed": 1,
+            "apcer": 0.3333333333333333
+          }
+        },
+        "apcer_worst": 0.3333333333333333,
+        "confusion": [
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "acer": 0.25
+      },
+      "train_seconds": 0.027054899983340874,
+      "audit": {
+        "held_out_train_subjects": [
+          [
+            "s00",
+            "s05"
+          ],
+          [
+            "s04"
+          ],
+          [
+            "s03"
+          ],
+          [
+            "s02"
+          ],
+          [
+            "s01"
+          ]
+        ],
+        "protocol": "oof",
+        "second_level_size": 48,
+        "first_level_sample_ids": [
+          "s00_p0_f0",
+          "s00_p0_f1",
+          "s00_p1_f0",
+          "s00_p1_f1",
+          "s00_p2_f0",
+          "s00_p2_f1",
+          "s00_p3_f0",
+          "s00_p3_f1",
+          "s01_p0_f0",
+          "s01_p0_f1",
+          "s01_p1_f0",
+          "s01_p1_f1",
+          "s01_p2_f0",
+          "s01_p2_f1",
+          "s01_p3_f0",
+          "s01_p3_f1",
+          "s02_p0_f0",
+          "s02_p0_f1",
+          "s02_p1_f0",
+          "s02_p1_f1",
+          "s02_p2_f0",
+          "s02_p2_f1",
+          "s02_p3_f0",
+          "s02_p3_f1",
+          "s03_p0_f0",
+          "s03_p0_f1",
+          "s03_p1_f0",
+          "s03_p1_f1",
+          "s03_p2_f0",
+          "s03_p2_f1",
+          "s03_p3_f0",
+          "s03_p3_f1",
+          "s04_p0_f0",
+          "s04_p0_f1",
+          "s04_p1_f0",
+          "s04_p1_f1",
+          "s04_p2_f0",
+          "s04_p2_f1",
+          "s04_p3_f0",
+          "s04_p3_f1",
+          "s05_p0_f0",
+          "s05_p0_f1",
+          "s05_p1_f0",
+          "s05_p1_f1",
+          "s05_p2_f0",
+          "s05_p2_f1",
+          "s05_p3_f0",
+          "s05_p3_f1"
+        ]
+      },
+      "features": 472
+    }
+  },
+  "timings": {
+    "full": {
+      "schemes_timed_together": [
+        "qiu"
+      ],
+      "ms_median": 22.306099999696016,
+      "ms_p95": 31.443050000234507,
+      "max_relative_gap": 0.0004999652639653845
+    },
+    "cropped": {
+      "schemes_timed_together": [
+        "qiu"
+      ],
+      "ms_median": 13.35959997959435,
+      "ms_p95": 19.392024994886015,
+      "max_relative_gap": 0.0004992106223564077
+    }
+  },
+  "frames_sha256": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec"
+}

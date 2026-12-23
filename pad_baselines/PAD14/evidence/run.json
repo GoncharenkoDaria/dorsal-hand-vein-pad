@@ -1,0 +1,78 @@
+{
+  "version": "pad14.1",
+  "methods": {
+    "1": "nguyen",
+    "2": "idiap",
+    "3": "guc",
+    "4": "blab",
+    "5": "grip",
+    "6": "qiu",
+    "7": "fpnet",
+    "8": "nguyen2017",
+    "9": "debiasi",
+    "10": "schuiki",
+    "11": "dsc_lsvm",
+    "12": "haralick",
+    "13": "sift",
+    "14": "asaari"
+  },
+  "baseline": "e82e8d790d7758f6fb9ae3c05f5e5ddc969aa758aea42c36b9bf412c12276478",
+  "inputs": {
+    "original": {
+      "manifest": "e7f3822dd94013299ff15146dbb800c0679923266bdabb7f7102338b67f9b689",
+      "decoded": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec"
+    },
+    "stretched": {
+      "manifest": "d9b6e79c09cb0f97eeaf83238c081b8a266497c0af012e1d4c12ceeeb44e2473",
+      "decoded": "e25cf95c880d144176ec4215a877de6508420a1ac734139d7507cbc70059a1dc"
+    }
+  },
+  "dataset": "synthetic_software_test",
+  "synthetic": true,
+  "counts": {
+    "train": {
+      "people": 6,
+      "frames": 48,
+      "bona_fide": 12,
+      "attacks": 12
+    },
+    "dev": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    },
+    "test": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    }
+  },
+  "known": [
+    "pattern_a",
+    "pattern_b"
+  ],
+  "unseen": [
+    "unseen_c"
+  ],
+  "unit": "presentation",
+  "positive": "bona_fide",
+  "gallery": "24339ffaf07f4cb02f8b64e32018da5634931c11ead640d28aeae408342fabb4",
+  "references": "independent_synthetic",
+  "rule": "dev EER; frozen uses raw",
+  "sha256": {
+    "comparison.csv": "54f7fbc40adb4b504073025ac14b3bca37edcf241fe26f20f1e41bc22e5bc1b7",
+    "diagnostics.csv": "db4f930675e72a56202d91bb688a31db3d3f610f031b16b76659e2fdeb0d53fe",
+    "by_attack.csv": "20c4fe417bcd3ab25a4d04cf3358c604f549e1a0824e6ee6e662f9787669412b",
+    "transitions.csv": "da03f3481b68e34b1fff35c8d62a86180d26c1144eed0f2c39590e983eba68ab",
+    "decisions.csv": "97c4049ed8d3be17b80e23a98c7c4422f87cef89240ee68405c02a3900115896",
+    "new_types.csv": "8927cbc0919fb4b9bbbed70a18ba3e3f4ae7ff8c31cccedae6c34a1d2015b96e",
+    "frames.csv": "aec8ad04063b90ec8a086a1a2be59a3a6c4af42580dddf56f072642b1262ac09",
+    "models.csv": "b028240a60926d660da2443c5df76e3fa9d51ab1df88954bcaba3f12528fd6e3",
+    "training.csv": "34c98122d74ab6fdfb10d3dd63bb9d0eb88c9992aa78c4eed0145583fb58791d",
+    "pca.csv": "b191c2797f3b359321cccdcdc80cfd5f0220f19de7b81492e06bd63b7794c2c9",
+    "fusion.csv": "6bcbb43c0204c3c555c0fdd28624b10bf4760befd2f5fd3f01a598121f49e944",
+    "matches.csv": "38cb9af73f03830dd947e2766bf34945ea2ee0a27d6ee611f5bf71a891954c54"
+  }
+}

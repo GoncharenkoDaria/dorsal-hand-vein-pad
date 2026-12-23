@@ -1,0 +1,73 @@
+{
+  "dataset": "synthetic_software_test",
+  "synthetic": true,
+  "counts": {
+    "train": {
+      "people": 6,
+      "frames": 48,
+      "bona_fide": 12,
+      "attacks": 12
+    },
+    "dev": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    },
+    "test": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    }
+  },
+  "methods": {
+    "1": "nguyen",
+    "2": "idiap",
+    "3": "guc",
+    "4": "blab",
+    "5": "grip",
+    "6": "qiu",
+    "9": "debiasi",
+    "12": "haralick",
+    "13": "sift"
+  },
+  "known": [
+    "pattern_a",
+    "pattern_b"
+  ],
+  "unseen": [
+    "unseen_c"
+  ],
+  "views": [
+    "full",
+    "raw",
+    "norm"
+  ],
+  "unit": "presentation",
+  "positive": "bona_fide",
+  "scores": "mean per presentation",
+  "rule": "eer on dev",
+  "rates": "fractions",
+  "roi": "coordinates",
+  "nonidentical_crops": 93,
+  "padded_crops": 0,
+  "manifest_sha256": "ec97daa1370894bea35de078c6da59966651a37b636c0eb2c402376281c8cf95",
+  "inputs": {
+    "original": {
+      "manifest": "e7f3822dd94013299ff15146dbb800c0679923266bdabb7f7102338b67f9b689",
+      "decoded": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec"
+    },
+    "stretched": {
+      "manifest": "d9b6e79c09cb0f97eeaf83238c081b8a266497c0af012e1d4c12ceeeb44e2473",
+      "decoded": "e25cf95c880d144176ec4215a877de6508420a1ac734139d7507cbc70059a1dc"
+    }
+  },
+  "sha256": {
+    "decisions.csv": "202de01a422ceafe359a7830870e48aaad42ba3e4846a2d996c379840df191a8",
+    "comparison.csv": "459396939bf502c12afa3361c97766a61be527b50412853835aa1eae5eb996fd",
+    "diagnostics.csv": "6ab7af7dd770beac0182369da4726de7029072bcf403122fcd25d93fa0f4d5fc",
+    "by_attack.csv": "ead1a5e3b4f0589b72144e498e23d37c241e471250f20c804fbb22c364dc0724",
+    "transitions.csv": "e603f71fb2ff80e5243892fbbb3d1cf8644654798b3fe059dc7e43f0c4066636"
+  }
+}

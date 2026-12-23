@@ -1,0 +1,24 @@
+{
+  "purpose": "synthetic interface check only",
+  "notebooks": {
+    "nguyen_2013_01_features.ipynb": "435222e4b38cc215f1fcadf91f0f9dcd8b36bc05b1af8bd30e3fc6400c5fb180",
+    "nguyen_2013_02_train_evaluate.ipynb": "36ebbcd0f4df46bc4a3fbb1c75f756f9029904f11ca19ea09e316708ac9fe1de"
+  },
+  "features_checked": 384,
+  "frames": 48,
+  "svm_test_scores": 12,
+  "max_feature_error": 0.0,
+  "max_svm_error": 2.2537527399890678e-13,
+  "selected": [
+    "fft_r36",
+    "haar",
+    "daubechies_db4"
+  ],
+  "parameters": {
+    "C": 0.1,
+    "degree": 2,
+    "gamma": "scale",
+    "coef0": 0.0
+  },
+  "scope": "One frame per attempt. Compare pre-threshold scores, not calibrated answers."
+}

@@ -1,0 +1,8 @@
+{
+  "software_check": "new synthetic copy, invert intensity and horizontally flip all test frames",
+  "unchanged_train_dev_frames": 72,
+  "changed_test_frames": 24,
+  "identical_npz_models_and_thresholds": 27,
+  "arrays": "equal element by element, pickle disabled",
+  "prior_16_rows_match": true
+}

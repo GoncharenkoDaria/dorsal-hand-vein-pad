@@ -1,0 +1,3 @@
+-r requirements.txt
+-r ../VeinPAD/requirements-notebook.txt
+pandas==2.2.3

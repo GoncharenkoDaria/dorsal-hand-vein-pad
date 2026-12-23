@@ -1,0 +1,15 @@
+.venv/
+.cache/
+.runs/
+runs/
+private/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.npz
+*.joblib
+*.npy
+*.zip
+.local/

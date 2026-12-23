@@ -1,0 +1,79 @@
+{
+  "version": "ten-1",
+  "methods": {
+    "1": "nguyen",
+    "2": "idiap",
+    "3": "guc",
+    "4": "blab",
+    "5": "grip",
+    "6": "qiu",
+    "9": "debiasi",
+    "12": "haralick",
+    "13": "sift",
+    "14": "asaari"
+  },
+  "baseline": "e9a17676aeb80ea5a9cb0cda439b47055c956aa9c41fb4cd3912de4a5ed0cf8c",
+  "settings": {
+    "epochs": 6,
+    "seed": 2805,
+    "batch": 8,
+    "extended": true,
+    "validation": "genuine"
+  },
+  "dataset": "synthetic_software_test",
+  "synthetic": true,
+  "counts": {
+    "train": {
+      "people": 6,
+      "frames": 48,
+      "bona_fide": 12,
+      "attacks": 12
+    },
+    "dev": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    },
+    "test": {
+      "people": 3,
+      "frames": 24,
+      "bona_fide": 6,
+      "attacks": 6
+    }
+  },
+  "known": [
+    "pattern_a",
+    "pattern_b"
+  ],
+  "unseen": [
+    "unseen_c"
+  ],
+  "inputs": {
+    "original": {
+      "manifest": "e7f3822dd94013299ff15146dbb800c0679923266bdabb7f7102338b67f9b689",
+      "decoded": "1741e98c71f23aeff44c831c0099b859b3d80e48bb4c2ebd39f0e88c3fd442ec"
+    },
+    "stretched": {
+      "manifest": "d9b6e79c09cb0f97eeaf83238c081b8a266497c0af012e1d4c12ceeeb44e2473",
+      "decoded": "e25cf95c880d144176ec4215a877de6508420a1ac734139d7507cbc70059a1dc"
+    }
+  },
+  "positive": "bona_fide",
+  "unit": "presentation",
+  "score": "negative joint spectral error, averaged over frames",
+  "rule": "dev eer; frozen reuses raw",
+  "source": "https://doi.org/10.47852/bonviewAIA62027476",
+  "sha256": {
+    "comparison.csv": "f309649a70e7c32ee9d1a5161d5aa371307f084611b8b571fb946d90ba05d65d",
+    "diagnostics.csv": "be9362608046bf7258fa432ed5fab83d8702f809ffce5c9cdfded9a5c4a1507b",
+    "by_attack.csv": "d8ff3cc83ae9fe0eff1ce438d9d8f986d700900c410508c5bb939a71c49f2d43",
+    "transitions.csv": "9ea8ec5e2cc69e1d7fca56ec69d3afa98b14b5add8734e033a32300043943e15",
+    "decisions.csv": "7edbb06d6ceb362b43c11a2a886f0410d2ee637f28fcd0c5f4278bca96a625e2",
+    "new_types.csv": "d318e03abef80ae8c25c7bf5338045530d0b802c1fbbc974bf30d07cf30aa465",
+    "masks.csv": "3d7d92c6f77fc9b453e101788b9af74f97d4f1644b27871e0b47af3c21ce8366",
+    "spectra.csv": "17075342ad178574523d0e298891aded9fd9da12a126f0fe4d2d75df1e1396ed",
+    "training.csv": "2d967554fd19442211e2fd76a1f658c11204761280d869f36ed03a24ed220174",
+    "models.csv": "2e563b1f7c16d90b860adab68e8d67458d41057149b7caaed07a2ec61305b75d"
+  }
+}

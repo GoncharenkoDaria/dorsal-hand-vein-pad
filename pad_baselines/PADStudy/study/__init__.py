@@ -2,6 +2,12 @@
 from pathlib import Path
 import sys
 
+# Resolve the original package imports in a full repository checkout.
+_package = Path(__file__).resolve().parent
+_root = _package.parent.parent.parent
+if _root / "pad_baselines/PADStudy/study" == _package:
+    __path__.append(str(_root / "01_nguyen_2013"))
+
 ROOT = Path(__file__).resolve().parents[1]
 for directory in ("Tome2015", "Qiu2018", "VeinPAD"):
     package = ROOT.parent / directory

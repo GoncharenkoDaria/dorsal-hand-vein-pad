@@ -43,3 +43,9 @@ real7*/
 *.key
 .DS_Store
 Thumbs.db
+
+# Local packaging and notebook output
+build/
+dist/
+nguyen_2013_outputs/
+nguyen_2013_manifest.csv

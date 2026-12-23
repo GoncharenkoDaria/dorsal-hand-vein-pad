@@ -6,7 +6,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from .dataset import check_splits
-from .nets import tensor, FPNet
+from .nets import FPNet
+from .preprocessing import tensor
 from .classifiers import train_head, linear
 from asaari.engine import OfflineAdam
 from vein_pad.features import read_frame
